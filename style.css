@@ -71,7 +71,7 @@ header.nav.scrolled{box-shadow:var(--shadow)}
 .hamburger{display:none}
 
 /* hero */
-.hero{position:relative;background:radial-gradient(1200px 600px at 85% -10%,var(--hero1),transparent 60%),linear-gradient(160deg,var(--hero2),#04110c);color:#fff;padding:110px 0 130px;overflow:hidden}
+.hero{position:relative;background:radial-gradient(1200px 600px at 85% -10%,var(--hero1),transparent 60%),linear-gradient(160deg,var(--hero2),#04110c);color:#fff;padding:40px 0 70px;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(180deg,#000 30%,transparent)}
 .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;animation:float 14s ease-in-out infinite}
 .blob.b1{width:380px;height:380px;background:#16a37a;top:-100px;right:8%}
