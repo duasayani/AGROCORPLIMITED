@@ -515,7 +515,7 @@ body{overflow-x:clip}
 
 
 /* ===== HERO VIDEO ===== */
-.vhero{padding:0;position:relative;width:100vw;margin-left:calc(50% - 50vw);height:calc(100svh - 112px);min-height:460px;max-height:860px;background:#06150f;overflow:hidden}
+/* .vhero{padding:0;position:relative;width:100vw;margin-left:calc(50% - 50vw);height:calc(100svh - 112px);min-height:460px;max-height:860px;background:#06150f;overflow:hidden}
 .vhero-video{background-color: #0f6b4f; position:absolute;inset:0;width:100%;height:100%;object-fit:contain; }
 .vhero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,0) 35%,rgba(0,0,0,.45) 100%);pointer-events:none}
 .vhero-ui{position:absolute;inset:0;pointer-events:none}
@@ -525,4 +525,4 @@ body{overflow-x:clip}
 .vhero-scroll span{position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:vscroll 1.8s infinite}
 @keyframes vscroll{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
 @media (max-width:700px){.vhero{height:56svh;min-height:300px}.vhero-btn{left:14px;bottom:14px;padding:8px 14px;font-size:.8rem}.vhero-scroll{display:none}}
-@media (prefers-reduced-motion:reduce){.vhero-scroll span{animation:none}}
+@media (prefers-reduced-motion:reduce){.vhero-scroll span{animation:none}} */
